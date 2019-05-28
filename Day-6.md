@@ -1,0 +1,1 @@
+Http is a way of the client and server talking to each other.  The client can make requests to the server and the server will send back responses.  It can use verbs like GET, POST, etc.  Swagger is a way to check your server online and how the requests work on it. 
