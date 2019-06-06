@@ -1,11 +1,11 @@
 * Access Control : 
-* -role-based
-* -admin, user, etc
+*   -role-based
+*   -admin, user, etc
 
 * Access modes : 
-* -username/password w/ POST sign in user/pass in body or basic auth
-* -cookie token
-* -bearer token
+*   -username/password w/ POST sign in user/pass in body or basic auth
+*   -cookie token
+*   -bearer token
 
 * Implementation: 
 *     -model
@@ -17,8 +17,8 @@
 *       -sign up/sign in/sign out/ oauth
 
 * Access controls:
-* selective restrictions
-* admin can do all
-* editor can create or edit
-* users can look at things
-* RBAC(role based access controls)
+*   -selective restrictions
+*   -admin can do all
+*   -editor can create or edit
+*   -users can look at things
+*   -RBAC(role based access controls)
