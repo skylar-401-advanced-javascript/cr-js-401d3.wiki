@@ -7,7 +7,7 @@
 *   -cookie token
 *   -bearer token
 
-* Implementation: 
+* Implementation : 
 *     -model
 *     -middleware
 *       -authorization header
@@ -16,7 +16,7 @@
 *     -Routes
 *       -sign up/sign in/sign out/ oauth
 
-* Access controls:
+* Access controls :
 *   -selective restrictions
 *   -admin can do all
 *   -editor can create or edit
